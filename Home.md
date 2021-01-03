@@ -4,7 +4,7 @@ ustom Alien themed css for the Unraid login page.
 🛠️ Installation
 Recommended way:
 
-Install using the script and the plugin CA User Scripts
+Install using the [bash](https://github.com/brent3000/theme.park/blob/master/CSS/addons/unraid/login-page/custom_login.sh)script and the plugin CA User Scripts
 
 Add a new user script by clicking Add new script
 
